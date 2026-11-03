@@ -7,7 +7,6 @@ public class Pegawai {
         this.nama = nama;
         this.nip = nip;
         this.gajiPokok = gajiPokok;
-        System.out.println("1. Constructor Pegawai dijalankan");
     }
 
     public void tampilkanData() {
