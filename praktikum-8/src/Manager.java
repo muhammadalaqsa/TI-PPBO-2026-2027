@@ -6,6 +6,10 @@ public class Manager extends Pegawai {
         this.tunjanganJabatan = tunjanganJabatan;
     }
 
+    public double getTunjanganJabatan() {
+        return tunjanganJabatan;
+    }
+
     public void tampilkanRingkasan() {
         System.out.println("Manager: " + nama);
     }

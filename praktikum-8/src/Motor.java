@@ -5,4 +5,10 @@ public class Motor extends Kendaraan {
         super (nama, kecepatanMaks);
         this.jenisMotor = jenisMotor;
     }
+
+    public void tampilkanInfo() {
+        System.out.println("Merek: " + merek);
+        System.out.println("Kecepatan Maksimal: " + kecepatanMaks);
+        System.out.println("Jenis Motor: " + jenisMotor);
+    }
 }
