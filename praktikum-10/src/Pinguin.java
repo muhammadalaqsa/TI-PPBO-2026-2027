@@ -1,0 +1,11 @@
+public class Pinguin extends Hewan implements BisaBerenang {
+
+    public Pinguin(String nama) {
+        super(nama);
+    }
+
+    @Override
+    public void berenang() {
+        System.out.println(nama + " berenang di air dingin");
+    }
+}
